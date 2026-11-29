@@ -52,7 +52,7 @@
     </td>
   </tr>
   <tr>
-    <th colspan="6" align="center">Contributions</th>
+    <th colspan="6" align="center">Regular Contributions</th>
   </tr>
   <tr>
     <td colspan="3" width="50%" align="center" valign="top">
