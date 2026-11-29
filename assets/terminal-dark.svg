@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="&#x276F; Web Dev and FOSS Contributor">
+<style>
+.t{opacity:0;animation:show .01s linear forwards}
+.cur{opacity:0;animation:show .01s linear 2.08s forwards,blink 1s steps(1) 2.08s infinite}
+@keyframes show{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.t,.cur{animation:none;opacity:1}}
+</style>
+<rect x="1" y="1" width="1198" height="148" rx="12" fill="#000000" stroke="#30363d" stroke-width="1.5"/>
+<circle cx="30" cy="28" r="6" fill="#30363d"/><circle cx="50" cy="28" r="6" fill="#30363d"/><circle cx="70" cy="28" r="6" fill="#30363d"/>
+<text x="600" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="44"><tspan fill="#3fb950" font-weight="700">&#x276F;&#160;</tspan><tspan fill="#e6edf3"><tspan class="t" style="animation-delay:0.40s">W</tspan><tspan class="t" style="animation-delay:0.46s">e</tspan><tspan class="t" style="animation-delay:0.52s">b</tspan><tspan class="t" style="animation-delay:0.58s">&#160;</tspan><tspan class="t" style="animation-delay:0.64s">D</tspan><tspan class="t" style="animation-delay:0.70s">e</tspan><tspan class="t" style="animation-delay:0.76s">v</tspan><tspan class="t" style="animation-delay:0.82s">&#160;</tspan><tspan class="t" style="animation-delay:0.88s">a</tspan><tspan class="t" style="animation-delay:0.94s">n</tspan><tspan class="t" style="animation-delay:1.00s">d</tspan><tspan class="t" style="animation-delay:1.06s">&#160;</tspan><tspan class="t" style="animation-delay:1.12s">F</tspan><tspan class="t" style="animation-delay:1.18s">O</tspan><tspan class="t" style="animation-delay:1.24s">S</tspan><tspan class="t" style="animation-delay:1.30s">S</tspan><tspan class="t" style="animation-delay:1.36s">&#160;</tspan><tspan class="t" style="animation-delay:1.42s">C</tspan><tspan class="t" style="animation-delay:1.48s">o</tspan><tspan class="t" style="animation-delay:1.54s">n</tspan><tspan class="t" style="animation-delay:1.60s">t</tspan><tspan class="t" style="animation-delay:1.66s">r</tspan><tspan class="t" style="animation-delay:1.72s">i</tspan><tspan class="t" style="animation-delay:1.78s">b</tspan><tspan class="t" style="animation-delay:1.84s">u</tspan><tspan class="t" style="animation-delay:1.90s">t</tspan><tspan class="t" style="animation-delay:1.96s">o</tspan><tspan class="t" style="animation-delay:2.02s">r</tspan></tspan><tspan class="cur" fill="#3fb950">&#x2588;</tspan></text>
+</svg>
